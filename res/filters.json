@@ -1,0 +1,18 @@
+[
+  {
+    "type": "select",
+    "id": "sort",
+    "name": "Sắp xếp",
+    "options": ["Mới cập nhật", "Top ngày", "Top tuần", "Top tháng", "Xem nhiều nhất"],
+    "ids": ["", "viewed-day", "viewed-week", "viewed-month", "most-viewed"],
+    "default": ""
+  },
+  {
+    "type": "select",
+    "id": "genre",
+    "name": "Thể loại",
+    "options": ["Tất cả", "Full Color", "Không Che", "Có Che", "Big Boobs"],
+    "ids": ["", "full-color", "khong-che", "co-che", "big-boobs"],
+    "default": ""
+  }
+]
