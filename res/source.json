@@ -1,0 +1,21 @@
+{
+  "info": {
+    "id": "vi.hentaivnreal",
+    "name": "HentaiVNReal",
+    "version": 1,
+    "url": "https://hentaivnreal.com",
+    "contentRating": 2,
+    "languages": ["vi"]
+  },
+  "listings": [
+    { "id": "latest", "name": "Mới cập nhật" },
+    { "id": "viewed-day", "name": "Top ngày" },
+    { "id": "viewed-week", "name": "Top tuần" },
+    { "id": "viewed-month", "name": "Top tháng" },
+    { "id": "most-viewed", "name": "Xem nhiều nhất" }
+  ],
+  "config": {
+    "supportsArtistSearch": false,
+    "languageSelectType": "single"
+  }
+}
