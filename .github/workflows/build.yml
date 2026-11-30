@@ -1,0 +1,37 @@
+name: Build Aidoku source
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust + wasm target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache cargo
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install aidoku-cli
+        run: cargo install --git https://github.com/Aidoku/aidoku-rs aidoku-cli
+
+      - name: Package source
+        run: aidoku package
+
+      - name: Locate .aix
+        run: find . -name "*.aix" -not -path "./target/*" -print
+
+      - name: Upload .aix
+        uses: actions/upload-artifact@v4
+        with:
+          name: hentaivnreal-aidoku
+          path: |
+            **/*.aix
+          if-no-files-found: error
